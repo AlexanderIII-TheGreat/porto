@@ -1,0 +1,49 @@
+.portrait {
+  --dx:0px; --dy:0px;
+  grid-column:2; grid-row:1 / 3; position:relative; width:100%; aspect-ratio:1;
+  align-self:center; isolation:isolate; animation:arrive .9s var(--ease);
+}
+.portrait-core,.halo,.arc { position:absolute; border-radius:50%; pointer-events:none }
+.halo {
+  inset:6%; transform:translate(calc(var(--dx) * -.7),calc(var(--dy) * -.7));
+  transition:transform .8s var(--ease);
+  background:conic-gradient(from 36deg,#fff 0deg,#73a8fa 24deg,#1b61db 44deg,#ebffff 81deg,#5796f9 105deg,#f7fbff 133deg,#3888fd 157deg,#0e49b3 188deg,#86beff 204deg,#e0fcff 228deg,#fff 251deg,#4b91ff 288deg,#96d5ff 304deg,#fff 330deg,#b5deff 352deg,#fff);
+  box-shadow:inset 0 0 0 2px #ffffffbd,inset 0 0 18px #457bf56b, 0 20px 42px #2266d530;
+}
+.halo:before,.halo:after { content:''; position:absolute; border-radius:50% }
+.halo:before { inset:-5%; border:1px solid #ffffffdf; outline:1px solid #5298fa50; outline-offset:8px; box-shadow:0 0 15px #ffffffac; }
+.halo:after { inset:2%; border:1px solid white; box-shadow:inset 0 0 8px #3976db85; background:conic-gradient(from 145deg,#f8fcff,#4c91e7,#fff,#d9f5ff,#367bd6,#f8fcff); animation:glint 1.8s var(--ease) }
+.portrait-core {
+  inset:11%; overflow:hidden;
+  border:clamp(4px,.53vw,9px) solid white;
+  box-shadow:0 5px 18px #08286363; background:#661408;
+}
+.portrait-core img { width:100%; height:100%; object-fit:cover; object-position:50% 3%; transform:scale(1.04) translate(calc(var(--dx) * .38),calc(var(--dy) * .38)); transition:transform .48s var(--ease) }
+.arc { width:110%; height:110%; inset:-5%; transform:translate(var(--dx),var(--dy)); transition:transform .6s var(--ease); filter:drop-shadow(0 6px 6px #095aa74d); animation:sweep 1.2s var(--ease) }
+.satellite {
+  position:absolute; display:grid; place-items:center; width:15%; aspect-ratio:1; border-radius:27%;
+  background:linear-gradient(150deg,#ffffff,#f3faffee 55%,#cce6ffed); border:2px solid white;
+  box-shadow:inset 0 -3px 4px #377adb20,0 13px 26px #074cbb29;
+  transform:translate(var(--dx),var(--dy)) rotate(var(--tilt)); transition:transform .45s var(--ease),box-shadow .32s;
+  animation:float-in .95s var(--ease) backwards;
+}
+.satellite img { width:57%; height:57% }
+.react { top:13%; left:4%; --tilt:-11deg; animation-delay:.18s }
+.python { right:3%; top:16%; --tilt:11deg; animation-delay:.26s }
+.go { left:1%; bottom:18%; --tilt:8deg; animation-delay:.34s }
+.go img { width:78% }
+.docker { right:6%; bottom:9%; --tilt:-9deg; animation-delay:.42s }
+.satellite:hover,.satellite:focus-visible { transform:translateY(-5px) scale(1.13); box-shadow:0 15px 25px #105ccc45 }
+.headline h1,.headline h1 span { animation:arrive .8s var(--ease) backwards }
+.headline h1 span { display:inline-block; animation-delay:.1s; padding-right:.06em }
+@keyframes arrive { from {opacity:0; transform:translateY(22px)} }
+@keyframes float-in { from {opacity:0; transform:scale(.7) rotate(-18deg)} }
+@keyframes glint { from { transform:rotate(-110deg) } }
+@keyframes sweep { from { opacity:0; transform:rotate(23deg) scale(.85) } }
+@media (max-width:740px) {
+  .portrait { width:min(85%,350px); margin:18px auto 15px }
+  .satellite { width:17%; min-width:44px }
+}
+@media (prefers-reduced-motion:reduce) {
+  .portrait { --dx:0px!important; --dy:0px!important }
+}

@@ -10,12 +10,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
     "@fortawesome/fontawesome-free": "^7.1.0",
+    "@iconify-icons/logos": "^2.0.8",
     "@supabase/supabase-js": "^2.50.1",
     "@tailwindcss/vite": "^4.1.10",
     "@tippyjs/react": "^4.2.6",
     "aos": "^2.3.4",
     "boxicons": "^2.1.4",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.94.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-typed": "^2.0.12",

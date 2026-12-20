@@ -1,4 +1,3 @@
-import { useState } from "react";
 import contactData from "../data/contactData.jsx";
 import Tippy from '@tippyjs/react';
 import Swal from 'sweetalert2';
