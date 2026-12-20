@@ -205,7 +205,7 @@ function HomePage({ navigate, heroPaused, onTogglePause }) {
               <div className="tile-top">
                 <span className="tile-kicker">Co-CTO · PT Andara Rejo Makmur</span>
                 <p className="tile-lead">
-                  Memimpin 10 anggota tim IT dan membangun platform PropTech berbasis Agentic AI.
+                  Memimpin tim IT beranggotakan 10 orang untuk mengubah data operasional menjadi keputusan bisnis berbasis AI.
                 </p>
               </div>
               <div className="tile-bottom">
@@ -223,9 +223,9 @@ function HomePage({ navigate, heroPaused, onTogglePause }) {
               ariaLabel="Buka halaman Portfolio 5 Project Experience"
             >
               <div className="tile-top">
-                <span className="tile-kicker">5 Project Experience</span>
+                <span className="tile-kicker">Studi Kasus &amp; Rekam Jejak</span>
                 <p className="tile-lead">
-                  Studi kasus sistem enterprise dan Agentic AI: dari analisis leads BANT, otomasi sales, ERP real-time BI, hingga Super App nasional.
+                  Merancang sistem analisis prospek, intelijen bisnis real-time, dan otomasi operasional untuk mendorong pertumbuhan terukur.
                 </p>
               </div>
               <div className="tile-bottom">
@@ -243,9 +243,9 @@ function HomePage({ navigate, heroPaused, onTogglePause }) {
               ariaLabel="Buka halaman Contact"
             >
               <div className="tile-top">
-                <span className="tile-kicker">Kolaborasi &amp; Karier</span>
+                <span className="tile-kicker">Diskusi &amp; Kolaborasi</span>
                 <p className="tile-lead">
-                  Terbuka untuk diskusi arsitektur sistem, solusi AI bisnis, dan kepemimpinan engineering.
+                  Mari bahas kebutuhan analisis AI, arsitektur sistem, atau kepemimpinan engineering di tim Anda.
                 </p>
                 <div className="tile-metrics contact-metrics" aria-hidden="true">
                   <span className="metric-chip">
@@ -299,7 +299,7 @@ function HomePage({ navigate, heroPaused, onTogglePause }) {
               ariaLabel="Unduh CV PDF terbaru Abiyyu"
             >
               <div className="tile-top">
-                <span className="tile-kicker">CV PDF Terbaru</span>
+                <span className="tile-kicker">Curriculum Vitae</span>
               </div>
               <div className="tile-bottom" style={{ marginTop: 8 }}>
                 <span className="tile-label">Resume</span>

@@ -7,7 +7,7 @@ import {
 export const profile = {
   name: 'Abiyyu Abdiffatir Al Majid',
   firstName: 'Abiyyu',
-  role: 'AI Solutions & Engineering Lead',
+  role: 'AI Analyst & Engineering Lead',
   currentPosition: 'Co-Chief Technology Officer',
   currentCompany: 'PT Andara Rejo Makmur',
   location: 'Sragen, Jawa Tengah, Indonesia',
@@ -30,10 +30,10 @@ export const profile = {
 
 export const heroPhrases = [
   'Abiyyu Abdiffatir Al Majid',
-  'Co-CTO & AI Lead',
-  '3+ Years Experience',
-  'Agentic AI Architect',
-  '200K+ Users Scale',
+  'AI Analyst & Engineering Lead',
+  'Co-CTO · PT Andara Rejo Makmur',
+  'Data-Driven Systems Architect',
+  '3+ Years Hands-On Experience',
 ]
 
 export const impactStats = [

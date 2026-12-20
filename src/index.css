@@ -87,10 +87,14 @@
 }
 
 :root[data-theme='dark'] .brand-mark img,
-:root[data-theme='dark'] img[data-brand='Next.js'],
 :root[data-theme='dark'] img[data-brand='GitHub'],
 :root[data-theme='dark'] img[data-brand='Threads'] {
   filter: brightness(0) invert(1);
+}
+
+:root[data-theme='dark'] img[data-brand='Next.js'] {
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.28);
 }
 
 *,
