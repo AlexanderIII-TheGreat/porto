@@ -447,7 +447,7 @@ button:disabled {
   flex-direction: column;
   justify-content: space-between;
   text-align: left;
-  padding: clamp(14px, 2.3dvh, 26px);
+  padding: clamp(18px, 2.9dvh, 32px);
   border-radius: var(--radius-tile);
   background: var(--surface);
   backdrop-filter: blur(22px) saturate(140%);
@@ -498,40 +498,60 @@ button:disabled {
   z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: clamp(9px, 1.4dvh, 14px);
 }
 
 .tile-kicker {
-  font-size: 11px;
+  font-size: clamp(11.5px, 1.45dvh, 13px);
   font-weight: 700;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--indigo);
 }
 
 .tile-lead {
-  font-size: clamp(12.5px, 1.8dvh, 14.5px);
-  line-height: 1.5;
+  font-size: clamp(15px, min(1.3vw, 2.25dvh), 19px);
+  font-weight: 500;
+  line-height: 1.48;
+  letter-spacing: -0.015em;
   color: var(--ink-secondary);
-  max-width: 42ch;
+  max-width: 34ch;
+}
+
+.tile-portfolio .tile-lead {
+  font-size: clamp(19px, min(2.05vw, 3.35dvh), 30px);
+  font-weight: 500;
+  line-height: 1.32;
+  letter-spacing: -0.028em;
+  color: var(--ink);
+  max-width: 38ch;
+}
+
+.tile-contact .tile-lead {
+  font-size: clamp(16.5px, min(1.55vw, 2.55dvh), 23px);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--ink-secondary);
+  max-width: 34ch;
 }
 
 .tile-metrics {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 4px;
+  gap: 10px;
+  margin-top: 6px;
 }
 
 .metric-chip {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 5px 10px;
+  gap: 7px;
+  padding: 8px 14px;
   border-radius: 999px;
   background: var(--chip-bg);
   border: 1px solid var(--border);
-  font-size: 11.5px;
+  font-size: clamp(12.5px, 1.65dvh, 14px);
   font-weight: 600;
   color: var(--ink);
 }
@@ -547,22 +567,22 @@ button:disabled {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 10px;
-  margin-top: 12px;
+  gap: 12px;
+  margin-top: 14px;
 }
 
 .tile-label {
-  font-size: clamp(17px, 2.5dvh, 22px);
+  font-size: clamp(22px, min(2vw, 3.3dvh), 30px);
   font-weight: 600;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.035em;
   color: var(--ink);
 }
 
 .tile-arrow {
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: clamp(38px, 4.8dvh, 46px);
+  height: clamp(38px, 4.8dvh, 46px);
   border-radius: 50%;
   border: 1px solid var(--border-strong);
   background: var(--bg-pure);
@@ -887,7 +907,7 @@ button:disabled {
   }
 
   .tile-about .tile-lead {
-    font-size: 12.5px;
+    font-size: 13.5px;
     line-height: 1.45;
   }
 
@@ -896,7 +916,12 @@ button:disabled {
     grid-column: 1 / 13;
     grid-row: 2;
     min-height: 0;
-    padding: 18px;
+    padding: 20px;
+  }
+
+  .tile-portfolio .tile-lead {
+    font-size: 16.5px;
+    line-height: 1.42;
   }
 
   /* Row 3: Stack Full Width with BIG Tactile Badges */
@@ -922,12 +947,12 @@ button:disabled {
   .tile-contact {
     grid-column: 1 / 8;
     grid-row: 4;
-    min-height: 132px;
+    min-height: 136px;
     padding: 16px;
   }
 
   .tile-contact .tile-lead {
-    font-size: 12.5px;
+    font-size: 13.5px;
     line-height: 1.45;
   }
 
@@ -939,17 +964,17 @@ button:disabled {
     grid-column: 8 / 13;
     grid-row: 4;
     height: auto;
-    min-height: 132px;
+    min-height: 136px;
     padding: 16px;
   }
 
   .tile-label {
-    font-size: 17px;
+    font-size: 19px;
   }
 
   .tile-arrow {
-    width: 32px;
-    height: 32px;
+    width: 34px;
+    height: 34px;
   }
 }
 
