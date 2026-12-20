@@ -227,11 +227,6 @@ function HomePage({ navigate, heroPaused, onTogglePause }) {
                 <p className="tile-lead">
                   Studi kasus sistem enterprise dan Agentic AI: dari analisis leads BANT, otomasi sales, ERP real-time BI, hingga Super App nasional.
                 </p>
-                <div className="tile-metrics" aria-hidden="true">
-                  <span className="metric-chip"><strong>BANT</strong> Lead AI</span>
-                  <span className="metric-chip"><strong>200+</strong> Klien</span>
-                  <span className="metric-chip"><strong>200K+</strong> Users</span>
-                </div>
               </div>
               <div className="tile-bottom">
                 <span className="tile-label">Portfolio</span>
